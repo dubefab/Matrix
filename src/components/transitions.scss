@@ -1,0 +1,52 @@
+/* Matrix Theme - Transition Animations */
+
+body.transition-animations-on {
+  & a,
+  & .internal-link,
+  & .external-link,
+  & .cm-s-obsidian span.cm-link {
+    transition: color var(--fast), text-shadow var(--fast), background var(--fast);
+  }
+
+  & input[type="search"],
+  & input[type="number"],
+  & input[type="email"],
+  & textarea,
+  & select {
+    transition: border-color var(--fast), box-shadow var(--fast), background var(--fast);
+  }
+
+  & button,
+  & .clickable-icon,
+  & .mod-cta {
+    transition: background var(--fast), border-color var(--fast), transform var(--fast);
+  }
+
+  & .workspace-tab-header {
+    transition: border-color var(--fast);
+  }
+
+  & .tree-item-self {
+    transition: box-shadow var(--fast);
+  }
+
+  & .metadata-property {
+    transition: box-shadow var(--fast);
+  }
+
+  & .metadata-add-button {
+    transition: border-color var(--fast);
+  }
+
+  & .bases-toolbar .bases-toolbar-item:not(.bases-toolbar-results-menu) {
+    transition: border-color var(--fast);
+  }
+
+  & .bases-cards-item {
+    transition: box-shadow var(--fast);
+  }
+
+  & table.calendar div.day {
+    transition: box-shadow var(--fast);
+  }
+}

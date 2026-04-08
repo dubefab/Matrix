@@ -1,0 +1,103 @@
+/* Matrix Theme - Code Blocks & Syntax Highlighting */
+
+code,
+.markdown-rendered code:not([class*="language-"]),
+.cm-s-obsidian span.cm-inline-code {
+  background: var(--code-background);
+  color: var(--code-fg);
+  border: var(--border-w) solid var(--code-border);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  padding: 0.15em 0.4em;
+}
+
+pre,
+.markdown-rendered pre {
+  background: var(--code-background);
+  color: var(--code-fg);
+  border: var(--border-w) solid var(--code-border);
+  border-radius: var(--radius-m);
+  padding: 1em;
+  overflow: auto;
+  box-shadow: var(--shadow-2);
+  position: relative;
+}
+
+pre::before {
+  content: "MATRIX TERMINAL";
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  color: color-mix(in oklab, var(--code-fg) 50%, var(--background-primary));
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  opacity: 0.7;
+}
+
+.cm-s-obsidian .cm-comment {
+  color: #1c8a59;
+  opacity: 0.9;
+  font-style: italic;
+}
+
+.cm-s-obsidian .cm-link {
+  color: var(--text-accent);
+  text-decoration: underline;
+}
+
+.cm-s-obsidian .cm-formatting-header {
+  color: var(--text-accent);
+}
+
+.cm-s-obsidian .cm-tag {
+  color: #9fffdc;
+}
+
+.markdown-rendered code[class*="language-"] .token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #1c8a59;
+  opacity: 0.9;
+}
+
+.markdown-rendered code[class*="language-"] .token.punctuation {
+  color: #66ffc2;
+}
+
+.markdown-rendered code[class*="language-"] .token.selector,
+.token.tag {
+  color: #00ff9c;
+}
+
+.markdown-rendered code[class*="language-"] .token.property,
+.token.boolean,
+.token.number {
+  color: #00ffaa;
+}
+
+.markdown-rendered code[class*="language-"] .token.string {
+  color: #b6ffcf;
+}
+
+.markdown-rendered code[class*="language-"] .token.operator {
+  color: #72ff90;
+}
+
+.markdown-rendered code[class*="language-"] .token.keyword {
+  color: #57ffaf;
+}
+
+div.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock.HyperMD-codeblock-begin {
+  border-top: var(--border-w) solid var(--color-border);
+}
+
+div.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
+  border-left: var(--border-w) solid var(--color-border);
+  border-right: var(--border-w) solid var(--color-border);
+}
+
+div.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock.HyperMD-codeblock-end {
+  border-bottom: var(--border-w) solid var(--color-border);
+}

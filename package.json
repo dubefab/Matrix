@@ -1,0 +1,10 @@
+{
+  "name": "obsidian-matrix-theme",
+  "private": true,
+  "scripts": {
+    "build": "sass src/theme.scss theme.css --no-source-map --quiet"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}
